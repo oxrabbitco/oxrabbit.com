@@ -1,6 +1,6 @@
 # oxrabbit.com
 
-Website of OXRABBIT CO., LTD. (歐瑞比貿易有限公司). Version **OXSITE-20261229_v3**: a temporary "being rebuilt" page (English + Traditional Chinese). The full site with an online shop comes later.
+Website of OXRABBIT CO., LTD. (歐瑞比貿易有限公司). Version **OXSITE-20261229_v4**: a temporary "being rebuilt" page (English + Traditional Chinese). The full site with an online shop comes later.
 
 | File | What |
 |---|---|
